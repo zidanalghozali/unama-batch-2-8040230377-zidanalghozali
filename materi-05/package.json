@@ -1,0 +1,14 @@
+{
+  "name": "materi-05",
+  "version": "1.0.0",
+  "description": "Katalog Kelas Digital menggunakan Tailwind CSS",
+  "scripts": {
+    "start": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch",
+    "build": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --minify"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  },
+  "type": "commonjs"
+}

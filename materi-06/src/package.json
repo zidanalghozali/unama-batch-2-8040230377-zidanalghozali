@@ -1,0 +1,15 @@
+
+{
+  "name": "materi-06-tailwind-lanjutan",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "tailwindcss -i ./input.css -o ./output.css --watch",
+    "build": "tailwindcss -i ./input.css -o ./output.css --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.0",
+    "@tailwindcss/forms": "^0.5.10",
+    "tailwindcss": "^4.1.0"
+  }
+}

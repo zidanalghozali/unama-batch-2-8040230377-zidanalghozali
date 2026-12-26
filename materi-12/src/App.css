@@ -1,0 +1,173 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f4;
+    color: #263b3a;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 45px auto;
+    padding: 30px;
+}
+
+header {
+    text-align: center;
+    padding: 35px 20px;
+    margin-bottom: 25px;
+    background: #164e4a;
+    color: white;
+    border-radius: 18px;
+}
+
+header h1 {
+    margin: 0 0 12px;
+    font-size: 34px;
+}
+
+header p {
+    margin: 0;
+    color: #d1e7e3;
+}
+
+.greeting {
+    text-align: center;
+    padding: 18px;
+    margin-bottom: 30px;
+    background: #dcefeb;
+    color: #164e4a;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+section h2 {
+    color: #164e4a;
+}
+
+.mentor-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    margin-top: 20px;
+}
+
+.mentor-card,
+.timer-card {
+    padding: 27px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(22, 78, 74, 0.08);
+}
+
+.mentor-card {
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+
+.mentor-card:hover {
+    transform: translateY(-4px);
+}
+
+.mentor-card h3 {
+    margin-bottom: 8px;
+    color: #164e4a;
+}
+
+.mentor-card p {
+    color: #526966;
+}
+
+.mentor-avatar {
+    width: 70px;
+    height: 70px;
+    margin: auto;
+    display: grid;
+    place-items: center;
+    border-radius: 18px;
+    background: #dcefeb;
+    color: #164e4a;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.mentor-card span {
+    color: #718582;
+    font-size: 14px;
+}
+
+.timer-section {
+    margin-top: 38px;
+    text-align: center;
+}
+
+.timer-card {
+    margin-top: 20px;
+}
+
+.timer {
+    margin: 22px;
+    font-size: 52px;
+    font-weight: bold;
+    color: #164e4a;
+}
+
+.timer-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.custom-button,
+.toggle-button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #164e4a;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.custom-button:hover,
+.toggle-button:hover {
+    background: #28746c;
+}
+
+.custom-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.toggle-button {
+    background: #c2410c;
+}
+
+.toggle-button:hover {
+    background: #9a3412;
+}
+
+@media (max-width: 600px) {
+    .mentor-list {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        margin: 15px auto;
+        padding: 18px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    .timer {
+        font-size: 42px;
+    }
+}

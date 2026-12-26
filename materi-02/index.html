@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seminar Teknologi Digital 2026</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            background-color: #f4f7fb;
+            color: #263445;
+        }
+
+        header, footer {
+            background-color: #173653;
+            color: white;
+            text-align: center;
+            padding: 24px;
+        }
+
+        nav {
+            background-color: #28547c;
+            padding: 14px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 25px auto;
+            padding: 0 18px;
+        }
+
+        section {
+            background-color: white;
+            padding: 22px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #173653;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #d5deea;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #e8eef5;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+        }
+
+        input, select {
+            padding: 10px;
+            margin-top: 5px;
+            width: 100%;
+            border: 1px solid #cbd5e1;
+            border-radius: 5px;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: auto;
+        }
+
+        button {
+            margin-top: 18px;
+            padding: 12px 22px;
+            background-color: #173653;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #28547c;
+        }
+
+        audio, video {
+            display: block;
+            max-width: 100%;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Seminar Teknologi Digital 2026</h1>
+        <p>Meningkatkan Pengetahuan dan Keterampilan di Era Digital</p>
+    </header>
+
+    <nav>
+        <a href="#tentang">Tentang</a>
+        <a href="#agenda">Agenda</a>
+        <a href="#multimedia">Multimedia</a>
+        <a href="#pendaftaran">Pendaftaran</a>
+    </nav>
+
+    <main>
+
+        <section id="tentang">
+            <h2>Tentang Seminar</h2>
+            <p>
+                Seminar Teknologi Digital 2026 merupakan kegiatan
+                pembelajaran yang membahas perkembangan teknologi,
+                pemanfaatan internet, dan keterampilan digital.
+            </p>
+            <p>
+                Kegiatan ini terbuka bagi mahasiswa dan masyarakat
+                umum yang ingin menambah wawasan teknologi.
+            </p>
+        </section>
+
+        <section id="agenda">
+            <h2>Agenda Seminar</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>No.</th>
+                        <th>Waktu</th>
+                        <th>Kegiatan</th>
+                        <th>Pemateri</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>08.00 - 09.00</td>
+                        <td>Registrasi Peserta</td>
+                        <td>Panitia</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>09.00 - 10.30</td>
+                        <td>Perkembangan Teknologi Digital</td>
+                        <td>Pemateri 1</td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>10.30 - 12.00</td>
+                        <td>Pemanfaatan Teknologi dalam Pendidikan</td>
+                        <td>Pemateri 2</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="multimedia">
+            <h2>Multimedia Seminar</h2>
+
+            <h3>Audio</h3>
+            <p>Dengarkan audio pendukung kegiatan seminar berikut.</p>
+
+            <audio controls>
+                <source src="assets/audio.mp3" type="audio/mpeg">
+                Browser tidak mendukung pemutar audio.
+            </audio>
+
+            <h3>Video</h3>
+            <p>Saksikan video pendukung kegiatan seminar berikut.</p>
+
+            <video controls width="500">
+                <source src="assets/video.mp4" type="video/mp4">
+                Browser tidak mendukung pemutar video.
+            </video>
+        </section>
+
+        <section id="pendaftaran">
+            <h2>Formulir Pendaftaran</h2>
+
+            <p>Silakan isi data berikut untuk mengikuti seminar.</p>
+
+            <form action="terima-kasih.html" method="GET">
+
+                <label for="nama">Nama Lengkap</label>
+                <input
+                    type="text"
+                    id="nama"
+                    name="nama"
+                    placeholder="Masukkan nama lengkap"
+                    required
+                >
+
+                <label for="nim">NIM</label>
+                <input
+                    type="text"
+                    id="nim"
+                    name="nim"
+                    placeholder="Masukkan NIM"
+                    required
+                >
+
+                <label for="email">Alamat Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Masukkan alamat email"
+                    required
+                >
+
+                <label for="kelas">Pilihan Kelas</label>
+                <select id="kelas" name="kelas" required>
+                    <option value="">-- Pilih Kelas --</option>
+                    <option value="Teknologi Digital">Teknologi Digital</option>
+                    <option value="Pemrograman Web">Pemrograman Web</option>
+                    <option value="Keamanan Digital">Keamanan Digital</option>
+                </select>
+
+                <p>Jenis Peserta:</p>
+
+                <label>
+                    <input
+                        type="radio"
+                        name="peserta"
+                        value="Mahasiswa"
+                        required
+                    >
+                    Mahasiswa
+                </label>
+
+                <label>
+                    <input
+                        type="radio"
+                        name="peserta"
+                        value="Umum"
+                    >
+                    Umum
+                </label>
+
+                <label>
+                    <input
+                        type="checkbox"
+                        name="persetujuan"
+                        value="Setuju"
+                        required
+                    >
+                    Saya menyetujui pendaftaran seminar ini.
+                </label>
+
+                <button type="submit">Daftar Sekarang</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Seminar Teknologi Digital. Semua Hak Dilindungi.</p>
+    </footer>
+
+</body>
+</html>

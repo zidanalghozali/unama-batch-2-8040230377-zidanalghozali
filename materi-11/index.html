@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplikasi untuk mengatur dan memantau persiapan workshop.">
+    <title>Workshop Ready | Planner</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="app-container">
+        <header class="topbar">
+            <a href="#" class="brand">
+                <span class="brand-icon">WR</span>
+                <span>Workshop<span class="brand-light">Ready</span></span>
+            </a>
+            <span class="topbar-label">PERSONAL PLANNER</span>
+        </header>
+
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">PERSIAPAN ACARA</p>
+                <h1>Siapkan semuanya.<br><span>Mulai dengan percaya diri.</span></h1>
+                <p class="hero-description">
+                    Atur kebutuhan workshop dalam satu tempat.
+                    Tambahkan persiapan, pantau progres, dan pastikan tidak ada yang terlewat.
+                </p>
+            </div>
+            <div class="hero-mark" aria-hidden="true">
+                <span>✓</span>
+            </div>
+        </section>
+
+        <section class="summary-grid" aria-label="Ringkasan persiapan">
+            <article class="summary-card">
+                <span class="summary-label">Belum selesai</span>
+                <strong id="jumlah-aktif">0</strong>
+                <span class="summary-note">Item perlu disiapkan</span>
+            </article>
+
+            <article class="summary-card completed-card">
+                <span class="summary-label">Sudah selesai</span>
+                <strong id="jumlah-selesai">0</strong>
+                <span class="summary-note">Item telah disiapkan</span>
+            </article>
+
+            <article class="summary-card progress-card">
+                <span class="summary-label">Total persiapan</span>
+                <strong id="jumlah-total">0</strong>
+                <span class="summary-note">Seluruh kebutuhan workshop</span>
+            </article>
+        </section>
+
+        <section class="workspace">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">WORKSPACE</p>
+                    <h2>Daftar Persiapan</h2>
+                    <p class="section-description">
+                        Catat kebutuhan dan tandai setiap pekerjaan yang selesai.
+                    </p>
+                </div>
+                <span class="live-indicator">● Daftar aktif</span>
+            </div>
+
+            <section class="add-panel">
+                <div class="panel-heading">
+                    <span class="panel-icon">+</span>
+                    <div>
+                        <h3>Tambah kebutuhan</h3>
+                        <p>Masukkan hal yang perlu dipersiapkan.</p>
+                    </div>
+                </div>
+
+                <form id="form-persiapan">
+                    <label for="input-persiapan">Nama persiapan</label>
+                    <div class="input-row">
+                        <input
+                            type="text"
+                            id="input-persiapan"
+                            placeholder="Contoh: Menyiapkan proyektor"
+                            autocomplete="off"
+                        >
+                        <button type="submit" class="add-button">
+                            Tambahkan <span aria-hidden="true">＋</span>
+                        </button>
+                    </div>
+                </form>
+            </section>
+
+            <section class="task-panel">
+                <div class="task-heading">
+                    <h3>Rencana kerja</h3>
+                    <span id="label-total" class="total-label">0 persiapan</span>
+                </div>
+
+                <div class="progress-track" aria-label="Progres persiapan">
+                    <div id="progress-fill" class="progress-fill"></div>
+                </div>
+                <p id="progress-text" class="progress-text">Belum ada persiapan yang diselesaikan.</p>
+
+                <p id="pesan-kosong" class="empty-state">
+                    <span class="empty-icon">✦</span>
+                    <strong>Belum ada daftar persiapan</strong>
+                    <span>Tambahkan kebutuhan pertamamu melalui formulir di atas.</span>
+                </p>
+
+                <ul id="daftar-persiapan" class="task-list"></ul>
+            </section>
+        </section>
+
+        <footer class="footer">
+            <span>Workshop Ready</span>
+            <span>Proyek Pembelajaran JavaScript DOM · 2026</span>
+        </footer>
+    </main>
+</body>
+</html>

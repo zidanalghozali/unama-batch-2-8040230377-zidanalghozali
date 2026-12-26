@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pendaftaran Kelas Digital</title>
+    <link rel="stylesheet" href="./output.css">
+</head>
+
+<body class="min-h-screen bg-slate-100 text-slate-800 transition-colors duration-300 dark:bg-dark-surface dark:text-slate-100">
+
+    <main class="flex min-h-screen items-center justify-center px-4 py-10">
+
+        <section class="w-full max-w-xl rounded-2xl bg-white p-6 shadow-xl sm:p-9 dark:bg-slate-800">
+
+            <div class="mb-8 flex items-center justify-between">
+                <div>
+                    <p class="text-sm font-semibold uppercase tracking-wider text-brand dark:text-blue-400">
+                        Digital Learning Space
+                    </p>
+                    <h1 class="mt-2 text-2xl font-bold">Form Pendaftaran</h1>
+                    <p class="mt-2 text-sm text-slate-500 dark:text-slate-400">
+                        Daftarkan dirimu untuk mengikuti kelas digital.
+                    </p>
+                </div>
+
+                <button
+                    id="themeButton"
+                    type="button"
+                    class="rounded-xl border border-slate-300 px-4 py-2 text-sm font-semibold hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand dark:border-slate-600 dark:hover:bg-slate-700"
+                >
+                    🌙 Tema
+                </button>
+            </div>
+
+            <form class="space-y-5">
+
+                <div>
+                    <label for="nama" class="mb-2 block text-sm font-semibold">
+                        Nama Lengkap
+                    </label>
+                    <input
+                        id="nama"
+                        type="text"
+                        placeholder="Masukkan nama lengkap"
+                        required
+                        class="w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm dark:border-slate-600 dark:bg-slate-700"
+                    >
+                </div>
+
+                <div>
+                    <label for="email" class="mb-2 block text-sm font-semibold">
+                        Alamat Email
+                    </label>
+                    <input
+                        id="email"
+                        type="email"
+                        placeholder="nama@email.com"
+                        required
+                        aria-describedby="emailHelp"
+                        class="w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm invalid:border-rose-500 invalid:text-rose-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand dark:border-slate-600 dark:bg-slate-700 dark:invalid:border-rose-400"
+                    >
+                    <p id="emailHelp" class="mt-2 text-xs text-slate-500 dark:text-slate-400">
+                        Gunakan alamat email yang aktif dan memiliki format benar.
+                    </p>
+                </div>
+
+                <div>
+                    <label for="kelas" class="mb-2 block text-sm font-semibold">
+                        Pilihan Kelas
+                    </label>
+                    <select
+                        id="kelas"
+                        required
+                        class="w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm dark:border-slate-600 dark:bg-slate-700"
+                    >
+                        <option value="">Pilih kelas yang tersedia</option>
+                        <option value="html">HTML dan CSS Dasar</option>
+                        <option value="javascript">JavaScript Fundamental</option>
+                        <option value="react">React Dasar</option>
+                        <option value="tailwind">Tailwind CSS (Kuota Penuh)</option>
+                    </select>
+                </div>
+
+                <div class="rounded-xl bg-brand-light p-4 dark:bg-slate-700">
+                    <label class="flex items-start gap-3 text-sm">
+                        <input
+                            type="checkbox"
+                            required
+                            class="mt-1 rounded border-slate-300 text-brand focus:ring-brand"
+                        >
+                        <span class="text-slate-700 dark:text-slate-200">
+                            Saya menyetujui ketentuan pendaftaran dan bersedia mengikuti kegiatan pembelajaran.
+                        </span>
+                    </label>
+                </div>
+
+                <button
+                    type="submit"
+                    class="w-full rounded-lg bg-brand px-5 py-3 font-semibold text-white transition hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+                >
+                    Daftar Sekarang
+                </button>
+
+            </form>
+
+            <p class="mt-7 border-t border-slate-200 pt-5 text-center text-xs text-slate-500 dark:border-slate-700 dark:text-slate-400">
+                Dibuat oleh Zidan Alghozali
+            </p>
+
+        </section>
+    </main>
+
+    <script>
+        const themeButton = document.getElementById('themeButton');
+
+        themeButton.addEventListener('click', function () {
+            document.documentElement.classList.toggle('dark');
+
+            themeButton.textContent =
+                document.documentElement.classList.contains('dark')
+                    ? '☀️ Tema'
+                    : '🌙 Tema';
+        });
+
+        const classSelect = document.getElementById('kelas');
+        const fullOption = classSelect.querySelector(
+            'option[value="tailwind"]'
+        );
+
+        fullOption.disabled = true;
+        fullOption.textContent = 'Tailwind CSS (Kuota Penuh)';
+    </script>
+
+</body>
+</html>

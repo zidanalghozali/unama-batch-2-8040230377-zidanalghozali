@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "nama": "Fajar Ramadhan",
+        "email": "fajar.ramadhan@example.com",
+        "kategori": "Teman"
+    },
+    {
+        "id": 2,
+        "nama": "Nadia Permatasari",
+        "email": "nadia.permatasari@example.com",
+        "kategori": "Keluarga"
+    },
+    {
+        "id": 3,
+        "nama": "Raka Aditya",
+        "email": "raka.aditya@example.com",
+        "kategori": "Kerja"
+    },
+    {
+        "id": 4,
+        "nama": "Citra Maharani",
+        "email": "citra.maharani@example.com",
+        "kategori": "Teman"
+    }
+]
